@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Built for Reed Gallagher by AG1 Consulting</title>
+<meta name="description" content="A premium sales page and funnel built specifically for Reed Gallagher's Booked Out Senior Photographer program, by AG1 Consulting.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Built for Reed Gallagher, by AG1 Consulting">
+<meta property="og:description" content="The sales page and funnel your Booked Out program is missing, built before we ever get on a call.">
+<meta property="og:url" content="https://andrei170.github.io/reed-gallagher-hub/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Built for Reed Gallagher, by AG1 Consulting">
+<meta name="twitter:description" content="The sales page and funnel your Booked Out program is missing.">
+<link rel="icon" href="data:image/svg+xml,&lt;svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'&gt;&lt;text y='.9em' font-size='90'&gt;⚡&lt;/text&gt;&lt;/svg&gt;">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  :root{--gold:#C9973A;--gold2:#D4A84B;--bg:#000;--surface:rgba(255,255,255,.04);--line:rgba(255,255,255,.1);--text:#f3f4f6;--muted:#9aa0aa}
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Inter',-apple-system,Segoe UI,sans-serif;background:var(--bg);color:var(--text);line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  body::before{content:"";position:fixed;inset:0;z-index:-2;background:radial-gradient(700px 460px at 82% -6%,rgba(201,151,58,.16),transparent 60%),radial-gradient(620px 460px at 8% 6%,rgba(201,151,58,.08),transparent 60%)}
+  body::after{content:"";position:fixed;inset:0;z-index:-2;opacity:.5;background-image:linear-gradient(rgba(201,151,58,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(201,151,58,.05) 1px,transparent 1px);background-size:46px 46px;mask-image:radial-gradient(circle at 50% 25%,#000,transparent 80%)}
+  #prog{position:fixed;top:0;left:0;height:3px;width:0;z-index:99;background:linear-gradient(90deg,var(--gold2),var(--gold));box-shadow:0 0 14px rgba(201,151,58,.55)}
+  .ticker{position:relative;z-index:5;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:rgba(0,0,0,.4);overflow:hidden;white-space:nowrap}
+  .ticker .run{display:inline-block;padding:10px 0;animation:tick 30s linear infinite;font-family:ui-monospace,monospace;font-size:12.5px;letter-spacing:1.5px;color:var(--muted)}
+  .ticker .run span{margin:0 24px}.ticker .run b{color:var(--gold)}
+  @keyframes tick{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+  .wrap{max-width:920px;margin:0 auto;padding:0 22px}
+  a{color:inherit}
+  .btn{display:inline-block;background:linear-gradient(90deg,var(--gold2),var(--gold));color:#111;font-weight:800;padding:15px 32px;border-radius:9px;text-decoration:none;transition:transform .15s}
+  .btn:hover{transform:translateY(-2px)}
+  .gold{color:var(--gold)}
+  section{padding:54px 0}
+  .reveal{opacity:0;transform:translateY(22px);transition:.7s ease}.reveal.in{opacity:1;transform:none}
+  header.top{padding:60px 0 30px;text-align:center}
+  .badge{display:inline-block;border:1px solid var(--line);border-radius:30px;padding:7px 16px;font-size:13px;color:var(--muted);letter-spacing:1px;text-transform:uppercase;margin-bottom:22px}
+  h1{font-size:clamp(30px,5.5vw,50px);font-weight:800;letter-spacing:-1px;line-height:1.08}
+  h1 .gold{display:block}
+  .sub{color:var(--muted);font-size:18px;margin-top:16px}
+  .stats{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin:34px 0 6px}
+  .stat{background:var(--surface);backdrop-filter:blur(8px);border:1px solid var(--line);border-radius:14px;padding:18px 26px;min-width:150px}
+  .stat b{display:block;font-size:30px;font-weight:800;background:linear-gradient(90deg,var(--gold2),var(--gold));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+  .stat small{color:var(--muted);font-size:13px}
+  h2{font-size:26px;font-weight:800;margin-bottom:6px}
+  .lede{color:var(--muted);margin-bottom:22px}
+  .acc{background:var(--surface);backdrop-filter:blur(8px);border:1px solid var(--line);border-radius:14px;margin-bottom:14px;overflow:hidden}
+  .acc>button{width:100%;text-align:left;background:none;border:none;color:var(--text);font-size:18px;font-weight:700;padding:20px 22px;cursor:pointer;display:flex;justify-content:space-between;gap:14px;align-items:center}
+  .acc .body{max-height:0;overflow:hidden;transition:max-height .4s ease}
+  .acc .body .pad{padding:0 22px 22px;color:var(--muted)}
+  .acc.open .body{max-height:1500px}
+  .acc .tag{font-size:11px;color:var(--gold);border:1px solid var(--line);border-radius:20px;padding:3px 10px;letter-spacing:.5px}
+  .gap{border-left:3px solid var(--gold);padding:12px 0 12px 16px;margin:14px 0}.gap b{color:var(--text)}
+  .angle{padding:14px 0;border-bottom:1px solid var(--line)}.angle:last-child{border-bottom:none}
+  .angle h4{color:var(--gold);font-size:16px;margin-bottom:4px}
+  .ad{background:rgba(255,255,255,.03);border:1px solid var(--line);border-radius:10px;padding:16px;margin:12px 0}
+  .ad .lbl{font-size:11px;letter-spacing:1px;text-transform:uppercase;color:var(--gold);font-weight:700}
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+  .step{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px}.step b{color:var(--gold);font-size:13px}
+  .cta{text-align:center;background:linear-gradient(180deg,rgba(201,151,58,.12),transparent);border:1px solid var(--line);border-radius:20px;padding:46px 26px}
+  .glow{box-shadow:0 0 0 1px rgba(201,151,58,.16),0 24px 60px -34px rgba(201,151,58,.45)}
+  footer{border-top:1px solid var(--line);color:var(--muted);font-size:13px;padding:26px 0;text-align:center}
+  ul{margin:8px 0 8px 18px}
+  @media(max-width:760px){.steps{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<div id="prog"></div>
+<div class="ticker"><div class="run" id="run"><span>BUILT FOR <b>REED GALLAGHER</b></span><span>◆</span><span>BOOKED OUT SENIOR PHOTOGRAPHER</span><span>◆</span><span><b>SALES PAGE</b></span><span>◆</span><span>FUNNEL STRATEGY</span><span>◆</span><span><b>CONTENT ANGLES</b></span><span>◆</span><span>BY AG1 CONSULTING</span><span>◆</span></div></div>
+
+<header class="top"><div class="wrap reveal in">
+  <div class="badge">AG1 Consulting &nbsp;×&nbsp; Reed Gallagher</div>
+  <h1>I built this for you, Reed.<span class="gold">The automated enrollment path that replaces your manual DM applications.</span></h1>
+  <p class="sub">Right now photographers apply by sliding into your DMs and you qualify them one by one. This is the funnel that does the qualifying and enrolling for you: a real sales page, a free-guide opt-in, and an application that runs on its own. Built before we ever get on a call.</p>
+  <div class="stats">
+    <div class="stat"><b>90-day</b><small>flagship with no sales page (yet)</small></div>
+    <div class="stat"><b>2</b><small>split brands to consolidate</small></div>
+    <div class="stat"><b>$33</b><small>tripwire with nowhere to ascend</small></div>
+  </div>
+</div></header>
+
+<section><div class="wrap">
+  <h2 class="reveal">What I see right now</h2>
+  <p class="lede reveal">A quick read on where the money is leaking before we build anything.</p>
+
+  <div class="acc reveal"><button>The full picture <span class="tag">research</span></button><div class="body"><div class="pad">
+    <p>You are not missing a product. You have a tripwire, a flagship 90-day program, a community, and a digital guide. The issue is the path between them. Right now a photographer who wants in cannot find a page that sells the flagship, and the brand is split across two domains. Everything below is fixable fast.</p>
+    <div class="gap"><b>Gap 1: Enrollment is manual.</b> Applications come through your DMs one at a time, so you become the bottleneck. Warm photographers go cold waiting, and there is no page that sells the flagship and takes the application on its own.</div>
+    <div class="gap"><b>Gap 2: Split brand.</b> Your photography lives on one site and the coaching brand on another that does not load. A serious lead hits a dead end instead of a clear next step.</div>
+    <div class="gap"><b>Gap 3: No ascension and no list.</b> The $33 tripwire has nothing to climb into, and there is no email capture turning free content viewers into an owned audience you can invite back.</div>
+  </div></div></div>
+
+  <div class="acc reveal"><button>Campaign angles <span class="tag">positioning</span></button><div class="body"><div class="pad">
+    <div class="angle"><h4>The photography was never the problem</h4><p>Lead with the truth every talented-but-broke photographer feels: the work is good, the business was never built. Your whole flagship sits under this.</p></div>
+    <div class="angle"><h4>Booked out, not burned out</h4><p>Position the outcome as a full calendar at premium prices without hustling every week. Speaks to the photographer drowning in low-paid sessions.</p></div>
+    <div class="angle"><h4>Charge like the best in your town</h4><p>The pricing-and-positioning angle. Stop being chosen on price. Become the obvious premium choice for seniors in your area.</p></div>
+    <div class="angle"><h4>From free guide to booked out</h4><p>Use the Senior Style Guide as the top of the funnel, the tripwire as the warm-up, and the 90-day program as the real room.</p></div>
+  </div></div></div>
+
+  <div class="acc reveal"><button>Content + ad concepts <span class="tag">3 scripts</span></button><div class="body"><div class="pad">
+    <div class="ad"><div class="lbl">Direct response</div><p>"You take beautiful senior photos and you are still not booked out. That is not a talent problem, it is a business problem. I built a 90-day program that gives photographers the pricing, marketing and booking system behind a full calendar. Free Senior Style Guide in my bio. Come build the business behind the photos."</p></div>
+    <div class="ad"><div class="lbl">Proof led</div><p>"I am a Houston senior photographer who books out every season. It was not the camera that did it, it was the pricing and the system. Now I teach other photographers the exact build. If you are tired of guessing what to charge, start with my free Senior Style Guide."</p></div>
+    <div class="ad"><div class="lbl">Educational</div><p>"Here is why your senior inquiries ghost you. Your pricing is buried, your inquiry reply is slow, and there is no reason for them to choose you over the cheaper option. Fix those three and the calendar changes. I teach the full system inside Booked Out Senior Photographer."</p></div>
+  </div></div></div>
+
+  <div class="acc reveal"><button>The funnel blueprint <span class="tag">strategy</span></button><div class="body"><div class="pad">
+    <ul>
+      <li><b>Top:</b> free Senior Style Guide opt-in. Captures the email and starts the relationship.</li>
+      <li><b>Warm-up:</b> the $33 Booked X5 tripwire as the low-risk first yes.</li>
+      <li><b>Core:</b> the new Booked Out Senior Photographer sales page with an application.</li>
+      <li><b>Recurring:</b> the Photography Growth Hub community as the retention layer once it reopens.</li>
+      <li><b>One brand:</b> consolidate everything onto a single domain so nothing dead-ends.</li>
+    </ul>
+  </div></div></div>
+
+  <div class="acc reveal"><button>Your sales page (live) <span class="tag">preview</span></button><div class="body"><div class="pad">
+    <p>I built the full sales page for the flagship in your colors, using your own senior work. It is live right now:</p>
+    <p style="margin:14px 0"><a class="btn" href="https://andrei170.github.io/reed-gallagher-landing/" target="_blank">Open your sales page</a></p>
+    <p>Hero, the real problem, your gallery, the method, what is inside, the free guide opt-in, and an application. This is the page Booked Out Senior Photographer should have had all along.</p>
+  </div></div></div>
+</div></section>
+
+<section><div class="wrap">
+  <h2 class="reveal">How I would build the whole thing</h2>
+  <div class="steps" style="margin-top:18px">
+    <div class="step reveal"><b>01</b><p>One sales page + application for the flagship, on a single brand.</p></div>
+    <div class="step reveal"><b>02</b><p>Free guide opt-in + email capture to build the owned list.</p></div>
+    <div class="step reveal"><b>03</b><p>Tripwire-to-flagship ascension flow so the $33 buyers climb.</p></div>
+    <div class="step reveal"><b>04</b><p>Content and email follow-up so warm photographers do not slip away.</p></div>
+  </div>
+</div></section>
+
+<section><div class="wrap"><div class="cta reveal glow">
+  <h2>Want me to build the real version?</h2>
+  <p class="lede" style="max-width:560px;margin:10px auto 24px">Everything here is yours to keep either way, Reed. If you want the full funnel built and your flagship actually selling, let us talk.</p>
+  <a class="btn" href="https://calendly.com/ag-copy/call-with-andrei" target="_blank">Book a call with Andre</a>
+</div></div></section>
+
+<footer><div class="wrap">Built specifically for Reed Gallagher by AG1 Consulting. One-person full-stack marketing for operators with an audience and an offer that is not yet selling.</div></footer>
+<script>
+  const prog=document.getElementById('prog');addEventListener('scroll',()=>{const h=document.documentElement;prog.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%';});
+  const run=document.getElementById('run');run.innerHTML+=run.innerHTML;
+  const io=new IntersectionObserver((es)=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in')}),{threshold:.1});
+  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+  document.querySelectorAll('.acc>button').forEach(b=>b.addEventListener('click',()=>b.parentElement.classList.toggle('open')));
+</script>
+</body>
+</html>
